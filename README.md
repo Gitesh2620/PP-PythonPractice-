@@ -1,2 +1,2 @@
-# PP-PythonPractice-
+# PP (PythonPractice🥀)
 practice folder
