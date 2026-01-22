@@ -1,2 +1,2 @@
 # PP (PythonPractice🥀)
-practice folder
+Python practice and logic building repository
